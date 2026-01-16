@@ -1,0 +1,20 @@
+# Virtual environments
+venv311/
+venv*/
+.env/
+
+# Python cache
+*.__pycache__/
+*.pyc
+
+# App data / local persistence
+persistence/
+
+# Environment files
+.env
+.env.*
+
+# Logs
+*.log
+
+*.json
